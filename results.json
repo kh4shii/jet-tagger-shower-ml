@@ -1,0 +1,204 @@
+{
+ "n_train": 40000,
+ "n_test": 15000,
+ "duplicate_jets": 0,
+ "means": {
+  "simple": {
+   "particles": [
+    31.561866666666667,
+    50.837066666666665
+   ],
+   "width": [
+    0.0951934957113117,
+    0.15932412969047824
+   ]
+  },
+  "low_alpha": {
+   "particles": [
+    27.9096,
+    45.580533333333335
+   ],
+   "width": [
+    0.08370551446592435,
+    0.1424399221142133
+   ]
+  },
+  "vincia": {
+   "particles": [
+    32.583333333333336,
+    52.0084
+   ],
+   "width": [
+    0.09877808890018301,
+    0.1597479076349487
+   ]
+  }
+ },
+ "matrix": {
+  "baseline|simple|simple": {
+   "auc": 0.8447487466666668,
+   "auc_seed_std": 0.0,
+   "rejection": 16.198704103671705
+  },
+  "baseline|simple|low_alpha": {
+   "auc": 0.8505035733333333,
+   "auc_seed_std": 0.0,
+   "rejection": 18.564356435643564
+  },
+  "baseline|simple|vincia": {
+   "auc": 0.8628969955555557,
+   "auc_seed_std": 0.0,
+   "rejection": 25.25252525252525
+  },
+  "baseline|low_alpha|simple": {
+   "auc": 0.8447331733333334,
+   "auc_seed_std": 0.0,
+   "rejection": 16.304347826086957
+  },
+  "baseline|low_alpha|low_alpha": {
+   "auc": 0.8504741155555556,
+   "auc_seed_std": 0.0,
+   "rejection": 18.564356435643564
+  },
+  "baseline|low_alpha|vincia": {
+   "auc": 0.8626283199999999,
+   "auc_seed_std": 0.0,
+   "rejection": 25.33783783783784
+  },
+  "baseline|vincia|simple": {
+   "auc": 0.8428804266666666,
+   "auc_seed_std": 0.0,
+   "rejection": 14.450867052023122
+  },
+  "baseline|vincia|low_alpha": {
+   "auc": 0.8487068622222221,
+   "auc_seed_std": 0.0,
+   "rejection": 16.411378555798688
+  },
+  "baseline|vincia|vincia": {
+   "auc": 0.8646921066666666,
+   "auc_seed_std": 0.0,
+   "rejection": 24.193548387096776
+  },
+  "trees|simple|simple": {
+   "auc": 0.8656047111111111,
+   "auc_seed_std": 0.0,
+   "rejection": 20.491803278688522
+  },
+  "trees|simple|low_alpha": {
+   "auc": 0.8693867111111111,
+   "auc_seed_std": 0.0,
+   "rejection": 24.509803921568626
+  },
+  "trees|simple|vincia": {
+   "auc": 0.8851091555555557,
+   "auc_seed_std": 0.0,
+   "rejection": 29.64426877470356
+  },
+  "trees|low_alpha|simple": {
+   "auc": 0.8646334933333333,
+   "auc_seed_std": 0.0,
+   "rejection": 18.844221105527637
+  },
+  "trees|low_alpha|low_alpha": {
+   "auc": 0.8736403822222222,
+   "auc_seed_std": 0.0,
+   "rejection": 27.37226277372263
+  },
+  "trees|low_alpha|vincia": {
+   "auc": 0.8867122933333333,
+   "auc_seed_std": 0.0,
+   "rejection": 34.562211981566826
+  },
+  "trees|vincia|simple": {
+   "auc": 0.8643537777777778,
+   "auc_seed_std": 0.0,
+   "rejection": 18.38235294117647
+  },
+  "trees|vincia|low_alpha": {
+   "auc": 0.8717570222222222,
+   "auc_seed_std": 0.0,
+   "rejection": 26.408450704225352
+  },
+  "trees|vincia|vincia": {
+   "auc": 0.8872157777777778,
+   "auc_seed_std": 0.0,
+   "rejection": 34.403669724770644
+  },
+  "attention|simple|simple": {
+   "auc": 0.8826188948148147,
+   "auc_seed_std": 0.0007063159423848097,
+   "rejection": 26.2347896905241
+  },
+  "attention|simple|low_alpha": {
+   "auc": 0.8863812325925927,
+   "auc_seed_std": 0.0006000172030382501,
+   "rejection": 30.457471190506794
+  },
+  "attention|simple|vincia": {
+   "auc": 0.8984530785185186,
+   "auc_seed_std": 0.0007267028341148155,
+   "rejection": 41.52340500318246
+  },
+  "attention|vincia|simple": {
+   "auc": 0.8796851733333333,
+   "auc_seed_std": 0.0004033954666967327,
+   "rejection": 23.078824869723388
+  },
+  "attention|vincia|low_alpha": {
+   "auc": 0.8854534903703705,
+   "auc_seed_std": 0.00028729224991921474,
+   "rejection": 27.945038184024565
+  },
+  "attention|vincia|vincia": {
+   "auc": 0.9004779318518518,
+   "auc_seed_std": 0.0007666414982563607,
+   "rejection": 43.80692765808374
+  }
+ },
+ "auc_stat_error": 0.002879648633031423,
+ "fixed_cut": {
+  "simple": [
+   0.5008,
+   0.0492
+  ],
+  "low_alpha": [
+   0.6226666666666667,
+   0.08706666666666667
+  ],
+  "vincia": [
+   0.474,
+   0.0292
+  ]
+ },
+ "soft": {
+  "0": {
+   "simple->simple": 0.8656047111111111,
+   "simple->vincia": 0.8851091555555557,
+   "vincia->simple": 0.8643537777777778,
+   "vincia->vincia": 0.8872157777777778
+  },
+  "1": {
+   "simple->simple": 0.8608317955555556,
+   "simple->vincia": 0.8804158044444443,
+   "vincia->simple": 0.8592164088888888,
+   "vincia->vincia": 0.8823003555555555
+  },
+  "2": {
+   "simple->simple": 0.8482267377777778,
+   "simple->vincia": 0.8657094666666667,
+   "vincia->simple": 0.84641848,
+   "vincia->vincia": 0.8692597155555556
+  },
+  "5": {
+   "simple->simple": 0.8153746755555555,
+   "simple->vincia": 0.8246293244444445,
+   "vincia->simple": 0.8129763288888889,
+   "vincia->vincia": 0.8274009511111111
+  }
+ },
+ "tell_apart": {
+  "quark": 0.5305626933333333,
+  "gluon": 0.55490712
+ }
+}

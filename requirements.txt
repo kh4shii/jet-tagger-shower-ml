@@ -1,0 +1,5 @@
+numpy==2.5.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+torch==2.16.0
+pythia8mc==8.319.0
